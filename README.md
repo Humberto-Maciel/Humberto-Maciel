@@ -3,7 +3,7 @@
 # Humberto Maciel
 
 **Senior Functional Consultant & Salesforce Specialist**  
-**Energy & Utilities Cloud · OmniStudio · Multi-Cloud · DevOps · Agentforce**
+**Energy & Utilities Cloud · OmniStudio · Multi-Cloud · Salesforce DevOps · Agentforce**
 
 [![Portal & News](https://img.shields.io/badge/Portal_%26_News-humbertomaciel.click-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)](https://humbertomaciel.click)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%2Fin%2Fhumbertomaciel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/humbertomaciel/)
@@ -26,15 +26,22 @@ I connect **business strategy**, **functional consulting**, and **production-gra
 
 ---
 
-## Featured Salesforce Showcases
+## Open-Source Salesforce Engineering Tools
 
-| Project | Domain & Stack | Repository |
+| Repository | Focus & Capabilities | Stack |
 | :--- | :--- | :--- |
-| **EnergyCloud 2.2** | Multi-matrix Energy Solution Operating System on **Salesforce E&U Cloud, OmniStudio, Apex, LWC, Platform Events & Agentforce** | [View `salesforce-energycloud-os`](https://github.com/Humberto-Maciel/salesforce-energycloud-os) |
-| **BrokerOne** | 360° Multi-Line Brokerage Platform on **Sales, Service, Experience Cloud, Field Service, Custom CPQ & Agentforce** | [View `salesforce-brokerone-platform`](https://github.com/Humberto-Maciel/salesforce-brokerone-platform) |
-| **FoodHub** | Digital B2C Commerce & 24/7 Operations on **Salesforce Experience Cloud, LWC, Service Cloud & Omni-Channel** | [View `salesforce-foodhub-experience`](https://github.com/Humberto-Maciel/salesforce-foodhub-experience) |
+| [**`sf-release-self-healing`**](https://github.com/Humberto-Maciel/sf-release-self-healing) | Autonomous metadata validation error interception, semantic root-cause diagnosis & policy-gated pre-deploy self-healing | TypeScript · Node.js · Salesforce CLI |
+| [**`sf-chaos-canary-twin`**](https://github.com/Humberto-Maciel/sf-chaos-canary-twin) | In-memory Digital Twin & concurrency stress simulator to intercept Governor Limits (`SOQL 101`) before production | TypeScript · Node.js · Apex Analysis |
+| [**`sf-metadata-time-machine`**](https://github.com/Humberto-Maciel/sf-metadata-time-machine) | Bitemporal metadata snapshots, cross-story dependency graph, semantic collision radar & instant rollback | TypeScript · Node.js · Metadata API |
+| [**`sf-contract-truth-engine`**](https://github.com/Humberto-Maciel/sf-contract-truth-engine) | Shift-Left QA gate comparing User Story Acceptance Criteria against local Apex & Flow implementations | TypeScript · Node.js · Shift-Left QA |
 
-> Live Demo (Experience Cloud — FoodHub): [food247-dev-ed.my.site.com/247Food/s/](https://food247-dev-ed.my.site.com/247Food/s/)
+---
+
+## Featured Enterprise Cases (Private Repos · Full Showcases on Portal)
+
+- **EnergyCloud:** Multi-matrix Energy Solution Operating System on **Salesforce E&U Cloud, OmniStudio, Apex, LWC & Agentforce** — [Explore on humbertomaciel.click](https://humbertomaciel.click/#cases)
+- **BrokerOne:** 360° Multi-Line Brokerage Platform on **Sales, Service, Experience Cloud, Field Service & Custom CPQ** — [Explore on humbertomaciel.click](https://humbertomaciel.click/#cases)
+- **FoodHub:** Digital B2C Commerce & 24/7 Operations on **Salesforce Experience Cloud, LWC, Service Cloud & Omni-Channel** — [Explore on humbertomaciel.click](https://humbertomaciel.click/#cases)
 
 ---
 
